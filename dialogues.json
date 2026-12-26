@@ -1,0 +1,3113 @@
+{
+ "characters": {
+  "yuuki": {
+   "name": "Yuuki",
+   "who": "M",
+   "voice": "en-US-AndrewNeural",
+   "espeak": "en-us+m3"
+  },
+  "guy": {
+   "name": "Guy Crimson",
+   "who": "M",
+   "voice": "en-US-ChristopherNeural",
+   "espeak": "en-us+m2"
+  },
+  "laplace": {
+   "name": "Laplace",
+   "who": "M",
+   "voice": "en-US-EricNeural",
+   "espeak": "en-us+m4"
+  },
+  "footman": {
+   "name": "Footman",
+   "who": "M",
+   "voice": "en-US-GuyNeural",
+   "espeak": "en-us+m6"
+  },
+  "kazalim": {
+   "name": "Kazalim",
+   "who": "M",
+   "voice": "en-US-RogerNeural",
+   "espeak": "en-us+m7"
+  },
+  "inner_voice": {
+   "name": "Inner Voice",
+   "who": "M",
+   "voice": "en-US-SteffanNeural",
+   "espeak": "en-us+m1"
+  },
+  "narrator": {
+   "name": "Narrator",
+   "who": "M",
+   "voice": "en-US-BrianNeural",
+   "espeak": "en-us+m5"
+  },
+  "school_man": {
+   "name": "School Staff",
+   "who": "M",
+   "voice": "en-US-RogerNeural",
+   "espeak": "en-us+m6"
+  },
+  "officer": {
+   "name": "Officer",
+   "who": "M",
+   "voice": "en-US-GuyNeural",
+   "espeak": "en-us+m1"
+  },
+  "paramedic": {
+   "name": "Paramedic",
+   "who": "M",
+   "voice": "en-US-BrianNeural",
+   "espeak": "en-us+m4"
+  },
+  "advisor": {
+   "name": "Advisor",
+   "who": "M",
+   "voice": "en-US-BrianNeural",
+   "espeak": "en-us+m1"
+  },
+  "teare": {
+   "name": "Teare",
+   "who": "F",
+   "voice": "en-US-AvaNeural",
+   "espeak": "en-us+f1"
+  },
+  "kagali": {
+   "name": "Kagali",
+   "who": "F",
+   "voice": "en-US-MichelleNeural",
+   "espeak": "en-us+f2"
+  },
+  "world_voice": {
+   "name": "Voice of the World",
+   "who": "F",
+   "voice": "en-US-AriaNeural",
+   "espeak": "en-us+f4"
+  },
+  "mom": {
+   "name": "Mom",
+   "who": "F",
+   "voice": "en-US-JennyNeural",
+   "espeak": "en-us+f3"
+  },
+  "mourner_a": {
+   "name": "Mourner A",
+   "who": "F",
+   "voice": "en-US-EmmaNeural",
+   "espeak": "en-us+f5"
+  },
+  "mourner_b": {
+   "name": "Mourner B",
+   "who": "F",
+   "voice": "en-US-AnaNeural",
+   "espeak": "en-us+f3"
+  }
+ },
+ "scenes": [
+  {
+   "id": "p01s01",
+   "page": 1,
+   "scene": 1,
+   "image": "page01_scene01.png",
+   "w": 921,
+   "h": 889,
+   "lines": [
+    {
+     "who": "M",
+     "char": "guy",
+     "kind": "say",
+     "text": "Hey. The first time we've met, I think?"
+    }
+   ],
+   "sfx": [],
+   "fx": []
+  },
+  {
+   "id": "p01s02",
+   "page": 1,
+   "scene": 2,
+   "image": "page01_scene02.png",
+   "w": 319,
+   "h": 469,
+   "lines": [
+    {
+     "who": "M",
+     "char": "guy",
+     "kind": "say",
+     "text": "Well, congrats."
+    }
+   ],
+   "sfx": [],
+   "fx": []
+  },
+  {
+   "id": "p01s03",
+   "page": 1,
+   "scene": 3,
+   "image": "page01_scene03.png",
+   "w": 594,
+   "h": 469,
+   "lines": [
+    {
+     "who": "M",
+     "char": "guy",
+     "kind": "say",
+     "text": "You've officially grabbed my attention."
+    }
+   ],
+   "sfx": [],
+   "fx": []
+  },
+  {
+   "id": "p02s01",
+   "page": 2,
+   "scene": 1,
+   "image": "page02_scene01.png",
+   "w": 920,
+   "h": 1378,
+   "lines": [
+    {
+     "who": "M",
+     "char": "yuuki",
+     "kind": "think",
+     "text": "Two maids, with blue and green hair..."
+    },
+    {
+     "who": "M",
+     "char": "yuuki",
+     "kind": "think",
+     "text": "...but this man's hair is a deep rouge, redder than blood."
+    },
+    {
+     "who": "M",
+     "char": "yuuki",
+     "kind": "think",
+     "text": "This is the strongest of demon lords, a man Kagali and Clayman told me all about..."
+    },
+    {
+     "who": "M",
+     "char": "yuuki",
+     "kind": "say",
+     "text": "So you're Guy Crimson?"
+    }
+   ],
+   "sfx": [],
+   "fx": []
+  },
+  {
+   "id": "p03s01",
+   "page": 3,
+   "scene": 1,
+   "image": "page03_scene01.png",
+   "w": 817,
+   "h": 396,
+   "lines": [
+    {
+     "who": "M",
+     "char": "yuuki",
+     "kind": "say",
+     "text": "It's an honor to meet you."
+    },
+    {
+     "who": "M",
+     "char": "yuuki",
+     "kind": "say",
+     "text": "My name is Yuuki Kagurazaka."
+    },
+    {
+     "who": "M",
+     "char": "yuuki",
+     "kind": "say",
+     "text": "I sure didn't expect to see you coming to me like this."
+    }
+   ],
+   "sfx": [],
+   "fx": []
+  },
+  {
+   "id": "p03s02",
+   "page": 3,
+   "scene": 2,
+   "image": "page03_scene02.png",
+   "w": 818,
+   "h": 347,
+   "lines": [
+    {
+     "who": "M",
+     "char": "yuuki",
+     "kind": "say",
+     "text": "Did you want to join forces?"
+    }
+   ],
+   "sfx": [],
+   "fx": []
+  },
+  {
+   "id": "p03s03",
+   "page": 3,
+   "scene": 3,
+   "image": "page03_scene03.png",
+   "w": 921,
+   "h": 499,
+   "lines": [
+    {
+     "who": "M",
+     "char": "guy",
+     "kind": "say",
+     "text": "Ain't you a funny guy!"
+    },
+    {
+     "who": "M",
+     "char": "guy",
+     "kind": "say",
+     "text": "That's quite an attitude to take in front of me!"
+    }
+   ],
+   "sfx": [],
+   "fx": []
+  },
+  {
+   "id": "p04s01",
+   "page": 4,
+   "scene": 1,
+   "image": "page04_scene01.png",
+   "w": 921,
+   "h": 986,
+   "lines": [
+    {
+     "who": "M",
+     "char": "guy",
+     "kind": "say",
+     "text": "And maybe that wouldn't be such a bad offer, either."
+    },
+    {
+     "who": "M",
+     "char": "guy",
+     "kind": "say",
+     "text": "But it looks like you and Leon are enemies, eh?"
+    },
+    {
+     "who": "M",
+     "char": "guy",
+     "kind": "say",
+     "text": "And besides, isn't your little gang here..."
+    },
+    {
+     "who": "M",
+     "char": "guy",
+     "kind": "say",
+     "text": "...on its way to the East right now?"
+    }
+   ],
+   "sfx": [],
+   "fx": []
+  },
+  {
+   "id": "p04s02",
+   "page": 4,
+   "scene": 2,
+   "image": "page04_scene02.png",
+   "w": 826,
+   "h": 347,
+   "lines": [
+    {
+     "who": "M",
+     "char": "guy",
+     "kind": "say",
+     "text": "Because personally, I ain't a fan..."
+    },
+    {
+     "who": "M",
+     "char": "guy",
+     "kind": "say",
+     "text": "...of Ludora amassing yet more military power."
+    }
+   ],
+   "sfx": [],
+   "fx": []
+  },
+  {
+   "id": "p05s01",
+   "page": 5,
+   "scene": 1,
+   "image": "page05_scene01.png",
+   "w": 841,
+   "h": 595,
+   "lines": [
+    {
+     "who": "M",
+     "char": "yuuki",
+     "kind": "think",
+     "text": "\"Ludora.\""
+    },
+    {
+     "who": "M",
+     "char": "yuuki",
+     "kind": "think",
+     "text": "The name of the leader of the Eastern Empire."
+    },
+    {
+     "who": "M",
+     "char": "yuuki",
+     "kind": "think",
+     "text": "I don't know the nature of his relationship with Guy, but it's clearly a hostile one."
+    }
+   ],
+   "sfx": [],
+   "fx": []
+  },
+  {
+   "id": "p05s02",
+   "page": 5,
+   "scene": 2,
+   "image": "page05_scene02.png",
+   "w": 866,
+   "h": 707,
+   "lines": [
+    {
+     "who": "M",
+     "char": "yuuki",
+     "kind": "say",
+     "text": "Not willing to negotiate, huh?"
+    },
+    {
+     "who": "M",
+     "char": "yuuki",
+     "kind": "say",
+     "text": "Ah, well. That serves me just as fine."
+    },
+    {
+     "who": "M",
+     "char": "yuuki",
+     "kind": "say",
+     "text": "This way, I can test out the powers..."
+    },
+    {
+     "who": "M",
+     "char": "yuuki",
+     "kind": "say",
+     "text": "...of the strongest of demon lords before I come to the East."
+    }
+   ],
+   "sfx": [],
+   "fx": []
+  },
+  {
+   "id": "p06s01",
+   "page": 6,
+   "scene": 1,
+   "image": "page06_scene01.png",
+   "w": 920,
+   "h": 425,
+   "lines": [
+    {
+     "who": "M",
+     "char": "guy",
+     "kind": "say",
+     "text": "Oh, you think you can beat me?"
+    },
+    {
+     "who": "M",
+     "char": "yuuki",
+     "kind": "say",
+     "text": "Well, kind of. I was planning to sooner or later anyway..."
+    },
+    {
+     "who": "M",
+     "char": "yuuki",
+     "kind": "say",
+     "text": "...so this is just accelerating the timetable a bit."
+    }
+   ],
+   "sfx": [],
+   "fx": []
+  },
+  {
+   "id": "p06s02",
+   "page": 6,
+   "scene": 2,
+   "image": "page06_scene02.png",
+   "w": 863,
+   "h": 483,
+   "lines": [
+    {
+     "who": "M",
+     "char": "laplace",
+     "kind": "say",
+     "text": "Forget it, boss. Anyone but this dude!"
+    },
+    {
+     "who": "M",
+     "char": "laplace",
+     "kind": "say",
+     "text": "This guy Crimson's a cross-my-heart monster, I tell ya."
+    },
+    {
+     "who": "M",
+     "char": "laplace",
+     "kind": "say",
+     "text": "This ain't even gonna be a fight."
+    },
+    {
+     "who": "M",
+     "char": "laplace",
+     "kind": "say",
+     "text": "I'd run for it, but we can't just leave Footman here..."
+    },
+    {
+     "who": "M",
+     "char": "laplace",
+     "kind": "say",
+     "text": "What the heck are we gonna do?"
+    }
+   ],
+   "sfx": [],
+   "fx": []
+  },
+  {
+   "id": "p06s03",
+   "page": 6,
+   "scene": 3,
+   "image": "page06_scene03.png",
+   "w": 817,
+   "h": 362,
+   "lines": [
+    {
+     "who": "M",
+     "char": "guy",
+     "kind": "say",
+     "text": "Hey. Let him go."
+    }
+   ],
+   "sfx": [],
+   "fx": []
+  },
+  {
+   "id": "p07s01",
+   "page": 7,
+   "scene": 1,
+   "image": "page07_scene01.png",
+   "w": 921,
+   "h": 695,
+   "lines": [
+    {
+     "who": "F",
+     "char": "teare",
+     "kind": "say",
+     "text": "Footman!"
+    },
+    {
+     "who": "M",
+     "char": "guy",
+     "kind": "say",
+     "text": "Don't worry."
+    },
+    {
+     "who": "M",
+     "char": "guy",
+     "kind": "say",
+     "text": "If you beat me, I'll let you all go unhurt."
+    }
+   ],
+   "sfx": [],
+   "fx": []
+  },
+  {
+   "id": "p07s02",
+   "page": 7,
+   "scene": 2,
+   "image": "page07_scene02.png",
+   "w": 818,
+   "h": 288,
+   "lines": [
+    {
+     "who": "M",
+     "char": "yuuki",
+     "kind": "think",
+     "text": "I definitely can't afford to lose here."
+    },
+    {
+     "who": "M",
+     "char": "yuuki",
+     "kind": "think",
+     "text": "Even before I came to this world, my mind was made up."
+    }
+   ],
+   "sfx": [],
+   "fx": []
+  },
+  {
+   "id": "p07s03",
+   "page": 7,
+   "scene": 3,
+   "image": "page07_scene03.png",
+   "w": 921,
+   "h": 371,
+   "lines": [
+    {
+     "who": "M",
+     "char": "yuuki",
+     "kind": "think",
+     "text": "The world is inherently unfair... and I'm gonna take it all on."
+    }
+   ],
+   "sfx": [],
+   "fx": []
+  },
+  {
+   "id": "p08s01",
+   "page": 8,
+   "scene": 1,
+   "image": "page08_scene01.png",
+   "w": 960,
+   "h": 1378,
+   "lines": [],
+   "sfx": [],
+   "fx": []
+  },
+  {
+   "id": "p09s01",
+   "page": 9,
+   "scene": 1,
+   "image": "page09_scene01.png",
+   "w": 960,
+   "h": 1378,
+   "lines": [
+    {
+     "who": "M",
+     "char": "yuuki",
+     "kind": "think",
+     "text": "For me, everyday life was always a little boring."
+    },
+    {
+     "who": "M",
+     "char": "yuuki",
+     "kind": "think",
+     "text": "My parents gave me pretty much whatever I asked for..."
+    },
+    {
+     "who": "M",
+     "char": "yuuki",
+     "kind": "think",
+     "text": "...and if I studied, there was pretty much nothing I couldn't understand."
+    },
+    {
+     "who": "M",
+     "char": "school_man",
+     "kind": "say",
+     "text": "You truly do amaze me."
+    },
+    {
+     "who": "M",
+     "char": "school_man",
+     "kind": "say",
+     "text": "You could even try to enter college early, I'd say."
+    },
+    {
+     "who": "M",
+     "char": "yuuki",
+     "kind": "say",
+     "text": "Oh, I dunno..."
+    },
+    {
+     "who": "M",
+     "char": "yuuki",
+     "kind": "think",
+     "text": "But it's not like I was inherently dissatisfied with my life, either."
+    }
+   ],
+   "sfx": [],
+   "fx": []
+  },
+  {
+   "id": "p10s01",
+   "page": 10,
+   "scene": 1,
+   "image": "page10_scene01.png",
+   "w": 960,
+   "h": 1378,
+   "lines": [
+    {
+     "who": "M",
+     "char": "yuuki",
+     "kind": "think",
+     "text": "I was born with the ability to tap into..."
+    },
+    {
+     "who": "M",
+     "char": "yuuki",
+     "kind": "think",
+     "text": "...a kind of psychic power known as psychokinesis."
+    },
+    {
+     "who": "M",
+     "char": "yuuki",
+     "kind": "think",
+     "text": "But I never told anyone about that."
+    },
+    {
+     "who": "M",
+     "char": "yuuki",
+     "kind": "think",
+     "text": "I knew they'd just turn me into a sideshow if I did."
+    },
+    {
+     "who": "F",
+     "char": "mom",
+     "kind": "say",
+     "text": "We're almost ready to go, Yuuki!"
+    },
+    {
+     "who": "M",
+     "char": "yuuki",
+     "kind": "say",
+     "text": "Okay!"
+    },
+    {
+     "who": "M",
+     "char": "yuuki",
+     "kind": "think",
+     "text": "Life was boring, but it was decently fun, too."
+    },
+    {
+     "who": "M",
+     "char": "yuuki",
+     "kind": "think",
+     "text": "I had nothing at all to complain about."
+    },
+    {
+     "who": "M",
+     "char": "yuuki",
+     "kind": "think",
+     "text": "I didn't, but..."
+    }
+   ],
+   "sfx": [],
+   "fx": []
+  },
+  {
+   "id": "p11s01",
+   "page": 11,
+   "scene": 1,
+   "image": "page11_scene01.png",
+   "w": 960,
+   "h": 1378,
+   "lines": [
+    {
+     "who": "M",
+     "char": "officer",
+     "kind": "say",
+     "text": "Yeah, it's an injury crash between one car and one truck."
+    },
+    {
+     "who": "M",
+     "char": "officer",
+     "kind": "say",
+     "text": "The front of the car is mangled."
+    },
+    {
+     "who": "M",
+     "char": "officer",
+     "kind": "say",
+     "text": "Here, divert traffic for us."
+    },
+    {
+     "who": "M",
+     "char": "officer",
+     "kind": "say",
+     "text": "Several people will need rescue."
+    },
+    {
+     "who": "M",
+     "char": "paramedic",
+     "kind": "say",
+     "text": "Can you hear me? I'm a paramedic."
+    },
+    {
+     "who": "M",
+     "char": "paramedic",
+     "kind": "say",
+     "text": "We're gonna get you out of there."
+    },
+    {
+     "who": "M",
+     "char": "paramedic",
+     "kind": "say",
+     "text": "Can you say your name?"
+    }
+   ],
+   "sfx": [],
+   "fx": [
+    "flash"
+   ]
+  },
+  {
+   "id": "p12s01",
+   "page": 12,
+   "scene": 1,
+   "image": "page12_scene01.png",
+   "w": 960,
+   "h": 1378,
+   "lines": [
+    {
+     "who": "M",
+     "char": "yuuki",
+     "kind": "think",
+     "text": "I thought it was so incredibly unfair."
+    },
+    {
+     "who": "F",
+     "char": "mourner_a",
+     "kind": "say",
+     "text": "The truck driver dozed off, they said."
+    },
+    {
+     "who": "F",
+     "char": "mourner_b",
+     "kind": "say",
+     "text": "A big rig, right? It's so awful."
+    },
+    {
+     "who": "F",
+     "char": "mourner_b",
+     "kind": "say",
+     "text": "I feel terrible for Yuuki-kun..."
+    },
+    {
+     "who": "M",
+     "char": "yuuki",
+     "kind": "think",
+     "text": "At first, I seethed with rage against the driver who caused it."
+    }
+   ],
+   "sfx": [],
+   "fx": []
+  },
+  {
+   "id": "p13s01",
+   "page": 13,
+   "scene": 1,
+   "image": "page13_scene01.png",
+   "w": 960,
+   "h": 1378,
+   "lines": [
+    {
+     "who": "M",
+     "char": "yuuki",
+     "kind": "think",
+     "text": "But the subsequent trial unearthed some key facts."
+    },
+    {
+     "who": "M",
+     "char": "yuuki",
+     "kind": "think",
+     "text": "First, the driver suffered from chronic drowsiness due to his trucking company overworking him."
+    },
+    {
+     "who": "M",
+     "char": "yuuki",
+     "kind": "think",
+     "text": "This led to him passing out behind the wheel, resulting in the crash."
+    },
+    {
+     "who": "M",
+     "char": "yuuki",
+     "kind": "think",
+     "text": "The driver was every bit a victim, too."
+    },
+    {
+     "who": "M",
+     "char": "yuuki",
+     "kind": "think",
+     "text": "But you couldn't paint the trucking company as purely evil, either."
+    },
+    {
+     "who": "M",
+     "char": "yuuki",
+     "kind": "think",
+     "text": "The industry's intensely competitive. They couldn't be choosy with their jobs."
+    },
+    {
+     "who": "M",
+     "char": "yuuki",
+     "kind": "think",
+     "text": "They should have implemented reforms sooner, but the firm simply wasn't in good enough shape for it."
+    }
+   ],
+   "sfx": [],
+   "fx": []
+  },
+  {
+   "id": "p14s01",
+   "page": 14,
+   "scene": 1,
+   "image": "page14_scene01.png",
+   "w": 960,
+   "h": 1378,
+   "lines": [
+    {
+     "who": "M",
+     "char": "yuuki",
+     "kind": "think",
+     "text": "I was, like, \"What the hell?\""
+    },
+    {
+     "who": "M",
+     "char": "yuuki",
+     "kind": "think",
+     "text": "I had no idea who I should rage against any longer."
+    },
+    {
+     "who": "M",
+     "char": "yuuki",
+     "kind": "think",
+     "text": "The issue wasn't with one person, or one company."
+    },
+    {
+     "who": "M",
+     "char": "yuuki",
+     "kind": "think",
+     "text": "It lay in the entire way modern society is set up."
+    },
+    {
+     "who": "M",
+     "char": "yuuki",
+     "kind": "think",
+     "text": "But how can I get revenge on society?"
+    }
+   ],
+   "sfx": [],
+   "fx": []
+  },
+  {
+   "id": "p15s01",
+   "page": 15,
+   "scene": 1,
+   "image": "page15_scene01.png",
+   "w": 960,
+   "h": 1378,
+   "lines": [
+    {
+     "who": "M",
+     "char": "advisor",
+     "kind": "say",
+     "text": "Well, there's not much way to. Not by yourself."
+    },
+    {
+     "who": "M",
+     "char": "advisor",
+     "kind": "say",
+     "text": "If you really want to change society, the only way is to build a coalition of allies who agree with your ideas."
+    },
+    {
+     "who": "M",
+     "char": "yuuki",
+     "kind": "think",
+     "text": "I'd have to become a politician and try to reform the nation as I saw fit."
+    },
+    {
+     "who": "M",
+     "char": "yuuki",
+     "kind": "think",
+     "text": "It just seemed like it'd take forever."
+    },
+    {
+     "who": "M",
+     "char": "yuuki",
+     "kind": "think",
+     "text": "But if that's the only way, then I had to do it."
+    },
+    {
+     "who": "M",
+     "char": "yuuki",
+     "kind": "think",
+     "text": "And so, just as I began to walk down that long, long path..."
+    }
+   ],
+   "sfx": [],
+   "fx": []
+  },
+  {
+   "id": "p16s01",
+   "page": 16,
+   "scene": 1,
+   "image": "page16_scene01.png",
+   "w": 960,
+   "h": 1378,
+   "lines": [
+    {
+     "who": "M",
+     "char": "yuuki",
+     "kind": "think",
+     "text": "...I was summoned over here."
+    },
+    {
+     "who": "F",
+     "char": "world_voice",
+     "kind": "say",
+     "text": "Confirmed. Acquiring the unique skill \"Initiator\"... complete."
+    },
+    {
+     "who": "M",
+     "char": "yuuki",
+     "kind": "think",
+     "text": "As I made the voyage, I could sense..."
+    },
+    {
+     "who": "M",
+     "char": "yuuki",
+     "kind": "think",
+     "text": "...that my body was being taken apart and rebuilt with a great deal more energy."
+    },
+    {
+     "who": "M",
+     "char": "yuuki",
+     "kind": "think",
+     "text": "A power that attached itself to me in exactly the way I wanted it."
+    },
+    {
+     "who": "M",
+     "char": "yuuki",
+     "kind": "say",
+     "text": "\"Initiator,\" huh...?"
+    }
+   ],
+   "sfx": [],
+   "fx": []
+  },
+  {
+   "id": "p17s01",
+   "page": 17,
+   "scene": 1,
+   "image": "page17_scene01.png",
+   "w": 960,
+   "h": 1378,
+   "lines": [
+    {
+     "who": "M",
+     "char": "kazalim",
+     "kind": "say",
+     "text": "Give it..."
+    },
+    {
+     "who": "M",
+     "char": "kazalim",
+     "kind": "say",
+     "text": "That body..."
+    },
+    {
+     "who": "M",
+     "char": "kazalim",
+     "kind": "say",
+     "text": "Give it!!"
+    },
+    {
+     "who": "F",
+     "char": "world_voice",
+     "kind": "say",
+     "text": "Confirmed. Eliminating the evil force aimed at your body."
+    },
+    {
+     "who": "F",
+     "char": "world_voice",
+     "kind": "say",
+     "text": "Using \"Initiator\" to create \"Anti-Skill\"... complete."
+    }
+   ],
+   "sfx": [],
+   "fx": []
+  },
+  {
+   "id": "p18s01",
+   "page": 18,
+   "scene": 1,
+   "image": "page18_scene01.png",
+   "w": 960,
+   "h": 1378,
+   "lines": [
+    {
+     "who": "M",
+     "char": "kazalim",
+     "kind": "say",
+     "text": "No..."
+    },
+    {
+     "who": "M",
+     "char": "yuuki",
+     "kind": "think",
+     "text": "I surmised that this guy summoned me so he could take over my body."
+    },
+    {
+     "who": "M",
+     "char": "kazalim",
+     "kind": "say",
+     "text": "Why? Why?!"
+    },
+    {
+     "who": "M",
+     "char": "yuuki",
+     "kind": "think",
+     "text": "He had put every type of binding spell in place to keep me from resisting him..."
+    },
+    {
+     "who": "M",
+     "char": "yuuki",
+     "kind": "think",
+     "text": "...but not a single bit of it worked on me."
+    },
+    {
+     "who": "M",
+     "char": "kazalim",
+     "kind": "say",
+     "text": "Why did none of my spells work at all?!"
+    }
+   ],
+   "sfx": [],
+   "fx": []
+  },
+  {
+   "id": "p19s01",
+   "page": 19,
+   "scene": 1,
+   "image": "page19_scene01.png",
+   "w": 960,
+   "h": 1378,
+   "lines": [
+    {
+     "who": "M",
+     "char": "kazalim",
+     "kind": "say",
+     "text": "Ahh, I'm fading..."
+    },
+    {
+     "who": "M",
+     "char": "kazalim",
+     "kind": "say",
+     "text": "Help me! Please, help me!"
+    },
+    {
+     "who": "M",
+     "char": "kazalim",
+     "kind": "say",
+     "text": "All I want is to enjoy life with my friends!"
+    },
+    {
+     "who": "M",
+     "char": "kazalim",
+     "kind": "say",
+     "text": "I'm sick of being taken from!"
+    },
+    {
+     "who": "M",
+     "char": "kazalim",
+     "kind": "say",
+     "text": "Why is it only me? Why do I have to go through this?!"
+    },
+    {
+     "who": "M",
+     "char": "yuuki",
+     "kind": "say",
+     "text": "Fine."
+    }
+   ],
+   "sfx": [],
+   "fx": []
+  },
+  {
+   "id": "p20s01",
+   "page": 20,
+   "scene": 1,
+   "image": "page20_scene01.png",
+   "w": 960,
+   "h": 1378,
+   "lines": [
+    {
+     "who": "M",
+     "char": "yuuki",
+     "kind": "say",
+     "text": "I'm guessing you're pretty tired right now..."
+    },
+    {
+     "who": "M",
+     "char": "yuuki",
+     "kind": "say",
+     "text": "Why don't you take a nap inside of me?"
+    },
+    {
+     "who": "M",
+     "char": "yuuki",
+     "kind": "think",
+     "text": "I had been summoned by someone called the \"Curse Lord.\""
+    },
+    {
+     "who": "M",
+     "char": "yuuki",
+     "kind": "think",
+     "text": "It was the residual emotions of the demon lord Kazalim, reduced to his spiritual body."
+    },
+    {
+     "who": "M",
+     "char": "yuuki",
+     "kind": "think",
+     "text": "As Kazalim lived with me, he taught me a lot of things about this world."
+    }
+   ],
+   "sfx": [],
+   "fx": []
+  },
+  {
+   "id": "p21s01",
+   "page": 21,
+   "scene": 1,
+   "image": "page21_scene01.png",
+   "w": 960,
+   "h": 1378,
+   "lines": [
+    {
+     "who": "M",
+     "char": "yuuki",
+     "kind": "think",
+     "text": "The presence of monsters made it a pretty inhospitable one for humans."
+    },
+    {
+     "who": "M",
+     "char": "yuuki",
+     "kind": "think",
+     "text": "Dying was a given if you lacked the means to fight. No one even realized how unfair that was."
+    },
+    {
+     "who": "M",
+     "char": "yuuki",
+     "kind": "think",
+     "text": "Compared to my native world, the concepts of law and order were in their infancy."
+    },
+    {
+     "who": "M",
+     "char": "yuuki",
+     "kind": "think",
+     "text": "It was a world built on a far-from-perfect foundation."
+    },
+    {
+     "who": "M",
+     "char": "yuuki",
+     "kind": "think",
+     "text": "And if so..."
+    },
+    {
+     "who": "M",
+     "char": "yuuki",
+     "kind": "think",
+     "text": "...it was up to me to become its leader and steer it in the right direction."
+    },
+    {
+     "who": "M",
+     "char": "yuuki",
+     "kind": "think",
+     "text": "So that was my goal now."
+    },
+    {
+     "who": "M",
+     "char": "yuuki",
+     "kind": "think",
+     "text": "Taking over the world."
+    }
+   ],
+   "sfx": [],
+   "fx": []
+  },
+  {
+   "id": "p22s01",
+   "page": 22,
+   "scene": 1,
+   "image": "page22_scene01.png",
+   "w": 921,
+   "h": 993,
+   "lines": [],
+   "sfx": [],
+   "fx": [
+    "shake"
+   ]
+  },
+  {
+   "id": "p22s02",
+   "page": 22,
+   "scene": 2,
+   "image": "page22_scene02.png",
+   "w": 653,
+   "h": 364,
+   "lines": [],
+   "sfx": [],
+   "fx": []
+  },
+  {
+   "id": "p22s03",
+   "page": 22,
+   "scene": 3,
+   "image": "page22_scene03.png",
+   "w": 265,
+   "h": 348,
+   "lines": [
+    {
+     "who": "M",
+     "char": "yuuki",
+     "kind": "think",
+     "text": "Damn, this dude's tough...!"
+    }
+   ],
+   "sfx": [],
+   "fx": []
+  },
+  {
+   "id": "p23s01",
+   "page": 23,
+   "scene": 1,
+   "image": "page23_scene01.png",
+   "w": 921,
+   "h": 445,
+   "lines": [
+    {
+     "who": "M",
+     "char": "guy",
+     "kind": "say",
+     "text": "Some battle this is."
+    },
+    {
+     "who": "M",
+     "char": "guy",
+     "kind": "say",
+     "text": "That barely triggered an itch, you know."
+    },
+    {
+     "who": "M",
+     "char": "guy",
+     "kind": "say",
+     "text": "Entertain me a little more, would you?"
+    }
+   ],
+   "sfx": [],
+   "fx": []
+  },
+  {
+   "id": "p23s02",
+   "page": 23,
+   "scene": 2,
+   "image": "page23_scene02.png",
+   "w": 921,
+   "h": 911,
+   "lines": [
+    {
+     "who": "M",
+     "char": "guy",
+     "kind": "say",
+     "text": "'Cause otherwise I'm killing all of you."
+    },
+    {
+     "who": "M",
+     "char": "guy",
+     "kind": "say",
+     "text": "\"Napalm Burst\"!"
+    }
+   ],
+   "sfx": [],
+   "fx": [
+    "shake"
+   ]
+  },
+  {
+   "id": "p24s01",
+   "page": 24,
+   "scene": 1,
+   "image": "page24_scene01.png",
+   "w": 921,
+   "h": 961,
+   "lines": [],
+   "sfx": [],
+   "fx": [
+    "shake"
+   ]
+  },
+  {
+   "id": "p24s02",
+   "page": 24,
+   "scene": 2,
+   "image": "page24_scene02.png",
+   "w": 818,
+   "h": 395,
+   "lines": [
+    {
+     "who": "M",
+     "char": "yuuki",
+     "kind": "say",
+     "text": "You're wasting your time with magic!"
+    }
+   ],
+   "sfx": [],
+   "fx": []
+  },
+  {
+   "id": "p25s01",
+   "page": 25,
+   "scene": 1,
+   "image": "page25_scene01.png",
+   "w": 921,
+   "h": 310,
+   "lines": [],
+   "sfx": [],
+   "fx": []
+  },
+  {
+   "id": "p25s02",
+   "page": 25,
+   "scene": 2,
+   "image": "page25_scene02.png",
+   "w": 921,
+   "h": 254,
+   "lines": [],
+   "sfx": [],
+   "fx": []
+  },
+  {
+   "id": "p25s03",
+   "page": 25,
+   "scene": 3,
+   "image": "page25_scene03.png",
+   "w": 818,
+   "h": 337,
+   "lines": [
+    {
+     "who": "M",
+     "char": "guy",
+     "kind": "say",
+     "text": "Huh. You got some good instincts, don't you?"
+    },
+    {
+     "who": "M",
+     "char": "guy",
+     "kind": "say",
+     "text": "Realized that you'll die if you keep relying on that skill, huh?"
+    }
+   ],
+   "sfx": [],
+   "fx": []
+  },
+  {
+   "id": "p25s04",
+   "page": 25,
+   "scene": 4,
+   "image": "page25_scene04.png",
+   "w": 921,
+   "h": 419,
+   "lines": [
+    {
+     "who": "M",
+     "char": "yuuki",
+     "kind": "think",
+     "text": "Wait... Does he know about \"Anti-Skill\"?!"
+    },
+    {
+     "who": "M",
+     "char": "yuuki",
+     "kind": "think",
+     "text": "The magic flame didn't vanish right away at all!"
+    },
+    {
+     "who": "M",
+     "char": "yuuki",
+     "kind": "think",
+     "text": "And it was consuming oxygen like a normal flame!"
+    },
+    {
+     "who": "M",
+     "char": "yuuki",
+     "kind": "think",
+     "text": "I nearly asphyxiated!"
+    }
+   ],
+   "sfx": [],
+   "fx": []
+  },
+  {
+   "id": "p26s01",
+   "page": 26,
+   "scene": 1,
+   "image": "page26_scene01.png",
+   "w": 817,
+   "h": 475,
+   "lines": [
+    {
+     "who": "M",
+     "char": "yuuki",
+     "kind": "say",
+     "text": "...Why didn't you follow up and attack me again?"
+    },
+    {
+     "who": "M",
+     "char": "yuuki",
+     "kind": "say",
+     "text": "This isn't some kind of chivalrous duel, I don't think."
+    },
+    {
+     "who": "M",
+     "char": "guy",
+     "kind": "say",
+     "text": "Quit playing dumb. You must've realized by now, right?"
+    }
+   ],
+   "sfx": [],
+   "fx": []
+  },
+  {
+   "id": "p26s02",
+   "page": 26,
+   "scene": 2,
+   "image": "page26_scene02.png",
+   "w": 818,
+   "h": 311,
+   "lines": [
+    {
+     "who": "M",
+     "char": "guy",
+     "kind": "say",
+     "text": "I've picked up on the secret of your powers!"
+    }
+   ],
+   "sfx": [],
+   "fx": []
+  },
+  {
+   "id": "p26s03",
+   "page": 26,
+   "scene": 3,
+   "image": "page26_scene03.png",
+   "w": 859,
+   "h": 458,
+   "lines": [
+    {
+     "who": "M",
+     "char": "guy",
+     "kind": "say",
+     "text": "See, there's this man I know who can cancel all forms of magic..."
+    },
+    {
+     "who": "M",
+     "char": "guy",
+     "kind": "say",
+     "text": "But if we ever fought, I'd still win."
+    },
+    {
+     "who": "M",
+     "char": "guy",
+     "kind": "say",
+     "text": "Why? Because he can't cancel out anything besides magic."
+    }
+   ],
+   "sfx": [],
+   "fx": []
+  },
+  {
+   "id": "p27s01",
+   "page": 27,
+   "scene": 1,
+   "image": "page27_scene01.png",
+   "w": 851,
+   "h": 371,
+   "lines": [
+    {
+     "who": "M",
+     "char": "guy",
+     "kind": "say",
+     "text": "And as far as I know..."
+    },
+    {
+     "who": "M",
+     "char": "guy",
+     "kind": "say",
+     "text": "There's no way to perfectly block the laws of physics in this world."
+    },
+    {
+     "who": "M",
+     "char": "guy",
+     "kind": "say",
+     "text": "It seems like your ability applies to skills as well as magic..."
+    }
+   ],
+   "sfx": [],
+   "fx": []
+  },
+  {
+   "id": "p27s02",
+   "page": 27,
+   "scene": 2,
+   "image": "page27_scene02.png",
+   "w": 621,
+   "h": 372,
+   "lines": [
+    {
+     "who": "M",
+     "char": "guy",
+     "kind": "say",
+     "text": "But you can't cancel out an art that combines both magic and a skill at the same time, I bet."
+    }
+   ],
+   "sfx": [],
+   "fx": []
+  },
+  {
+   "id": "p27s03",
+   "page": 27,
+   "scene": 3,
+   "image": "page27_scene03.png",
+   "w": 298,
+   "h": 372,
+   "lines": [
+    {
+     "who": "M",
+     "char": "guy",
+     "kind": "say",
+     "text": "And now that we're clear on that..."
+    }
+   ],
+   "sfx": [],
+   "fx": []
+  },
+  {
+   "id": "p27s04",
+   "page": 27,
+   "scene": 4,
+   "image": "page27_scene04.png",
+   "w": 921,
+   "h": 551,
+   "lines": [
+    {
+     "who": "M",
+     "char": "guy",
+     "kind": "say",
+     "text": "Just killing you on the spot would defeat the whole purpose of me showing up."
+    },
+    {
+     "who": "M",
+     "char": "guy",
+     "kind": "say",
+     "text": "Why don't you try entertaining me while I'm here?"
+    }
+   ],
+   "sfx": [],
+   "fx": []
+  },
+  {
+   "id": "p28s01",
+   "page": 28,
+   "scene": 1,
+   "image": "page28_scene01.png",
+   "w": 921,
+   "h": 1313,
+   "lines": [
+    {
+     "who": "M",
+     "char": "yuuki",
+     "kind": "say",
+     "text": "Well, just because you've spotted a few of my abilities..."
+    },
+    {
+     "who": "M",
+     "char": "yuuki",
+     "kind": "say",
+     "text": "...doesn't mean you're safe to order me around yet."
+    },
+    {
+     "who": "M",
+     "char": "laplace",
+     "kind": "say",
+     "text": "H-holy..."
+    }
+   ],
+   "sfx": [],
+   "fx": [
+    "shake"
+   ]
+  },
+  {
+   "id": "p29s01",
+   "page": 29,
+   "scene": 1,
+   "image": "page29_scene01.png",
+   "w": 836,
+   "h": 475,
+   "lines": [
+    {
+     "who": "M",
+     "char": "laplace",
+     "kind": "think",
+     "text": "His body... It's up to \"Enlightened\" level! Or maybe he's a \"Saint,\" even!"
+    },
+    {
+     "who": "M",
+     "char": "yuuki",
+     "kind": "think",
+     "text": "I can't win this as a human being."
+    },
+    {
+     "who": "M",
+     "char": "yuuki",
+     "kind": "think",
+     "text": "I gotta use all the power I have..."
+    }
+   ],
+   "sfx": [],
+   "fx": []
+  },
+  {
+   "id": "p29s02",
+   "page": 29,
+   "scene": 2,
+   "image": "page29_scene02.png",
+   "w": 818,
+   "h": 218,
+   "lines": [
+    {
+     "who": "M",
+     "char": "yuuki",
+     "kind": "think",
+     "text": "...to defeat this demon lord."
+    }
+   ],
+   "sfx": [],
+   "fx": []
+  },
+  {
+   "id": "p29s03",
+   "page": 29,
+   "scene": 3,
+   "image": "page29_scene03.png",
+   "w": 921,
+   "h": 643,
+   "lines": [
+    {
+     "who": "M",
+     "char": "guy",
+     "kind": "say",
+     "text": "That's your full power? What a farce."
+    },
+    {
+     "who": "M",
+     "char": "guy",
+     "kind": "say",
+     "text": "We could duke it out a million times, and you'd still never beat me."
+    },
+    {
+     "who": "M",
+     "char": "yuuki",
+     "kind": "say",
+     "text": "Yep... and in that case, let's have some fun!"
+    }
+   ],
+   "sfx": [],
+   "fx": []
+  },
+  {
+   "id": "p30s01",
+   "page": 30,
+   "scene": 1,
+   "image": "page30_scene01.png",
+   "w": 921,
+   "h": 970,
+   "lines": [
+    {
+     "who": "M",
+     "char": "narrator",
+     "kind": "think",
+     "text": "Yuuki was far stronger than Laplace ever imagined."
+    },
+    {
+     "who": "M",
+     "char": "narrator",
+     "kind": "think",
+     "text": "Taking advantage of \"Initiator,\" which let him create any skill he saw a need for..."
+    },
+    {
+     "who": "M",
+     "char": "narrator",
+     "kind": "think",
+     "text": "...he broke out a cavalcade of skills, one after the other."
+    }
+   ],
+   "sfx": [],
+   "fx": []
+  },
+  {
+   "id": "p30s02",
+   "page": 30,
+   "scene": 2,
+   "image": "page30_scene02.png",
+   "w": 771,
+   "h": 387,
+   "lines": [
+    {
+     "who": "M",
+     "char": "narrator",
+     "kind": "think",
+     "text": "But every single one of them..."
+    }
+   ],
+   "sfx": [],
+   "fx": []
+  },
+  {
+   "id": "p30s03",
+   "page": 30,
+   "scene": 3,
+   "image": "page30_scene03.png",
+   "w": 166,
+   "h": 387,
+   "lines": [],
+   "sfx": [],
+   "fx": [
+    "flash"
+   ]
+  },
+  {
+   "id": "p31s01",
+   "page": 31,
+   "scene": 1,
+   "image": "page31_scene01.png",
+   "w": 921,
+   "h": 794,
+   "lines": [
+    {
+     "who": "M",
+     "char": "narrator",
+     "kind": "think",
+     "text": "...had no effect on the demon lord Guy at all."
+    }
+   ],
+   "sfx": [],
+   "fx": [
+    "shake"
+   ]
+  },
+  {
+   "id": "p31s02",
+   "page": 31,
+   "scene": 2,
+   "image": "page31_scene02.png",
+   "w": 921,
+   "h": 560,
+   "lines": [
+    {
+     "who": "M",
+     "char": "narrator",
+     "kind": "think",
+     "text": "His unique skill could never outclass Guy's high-end ultimate skill."
+    },
+    {
+     "who": "M",
+     "char": "narrator",
+     "kind": "think",
+     "text": "The more attacks he broke out..."
+    },
+    {
+     "who": "M",
+     "char": "narrator",
+     "kind": "think",
+     "text": "...the clearer the size of the yawning gap between them."
+    }
+   ],
+   "sfx": [],
+   "fx": []
+  },
+  {
+   "id": "p32s01",
+   "page": 32,
+   "scene": 1,
+   "image": "page32_scene01.png",
+   "w": 960,
+   "h": 1378,
+   "lines": [
+    {
+     "who": "M",
+     "char": "laplace",
+     "kind": "think",
+     "text": "This makes no sense."
+    },
+    {
+     "who": "M",
+     "char": "laplace",
+     "kind": "think",
+     "text": "The boss ain't some pushover."
+    },
+    {
+     "who": "M",
+     "char": "laplace",
+     "kind": "think",
+     "text": "The demon lord Guy really is just too damn strong!"
+    }
+   ],
+   "sfx": [],
+   "fx": []
+  },
+  {
+   "id": "p33s01",
+   "page": 33,
+   "scene": 1,
+   "image": "page33_scene01.png",
+   "w": 921,
+   "h": 303,
+   "lines": [
+    {
+     "who": "M",
+     "char": "laplace",
+     "kind": "think",
+     "text": "This must be the \"Catastrophe\" class..."
+    }
+   ],
+   "sfx": [],
+   "fx": []
+  },
+  {
+   "id": "p33s02",
+   "page": 33,
+   "scene": 2,
+   "image": "page33_scene02.png",
+   "w": 356,
+   "h": 533,
+   "lines": [
+    {
+     "who": "M",
+     "char": "laplace",
+     "kind": "say",
+     "text": "Yep! I'd expect nothing less from the great demon lord Guy Crimson."
+    },
+    {
+     "who": "M",
+     "char": "guy",
+     "kind": "say",
+     "text": "Eh?"
+    }
+   ],
+   "sfx": [],
+   "fx": []
+  },
+  {
+   "id": "p33s03",
+   "page": 33,
+   "scene": 3,
+   "image": "page33_scene03.png",
+   "w": 540,
+   "h": 533,
+   "lines": [
+    {
+     "who": "M",
+     "char": "laplace",
+     "kind": "say",
+     "text": "We're the Moderate Harlequin Alliance, y'see; kind of a jack-of-all-trades outfit."
+    },
+    {
+     "who": "M",
+     "char": "laplace",
+     "kind": "say",
+     "text": "Our boss hired us to be here."
+    }
+   ],
+   "sfx": [],
+   "fx": []
+  },
+  {
+   "id": "p33s04",
+   "page": 33,
+   "scene": 4,
+   "image": "page33_scene04.png",
+   "w": 960,
+   "h": 404,
+   "lines": [
+    {
+     "who": "M",
+     "char": "laplace",
+     "kind": "say",
+     "text": "So now that he's been defeated, we're not really under any obligation to continue serving him..."
+    }
+   ],
+   "sfx": [],
+   "fx": []
+  },
+  {
+   "id": "p34s01",
+   "page": 34,
+   "scene": 1,
+   "image": "page34_scene01.png",
+   "w": 920,
+   "h": 453,
+   "lines": [
+    {
+     "who": "M",
+     "char": "laplace",
+     "kind": "say",
+     "text": "I just wanna help you, Mr. Guy, sir!"
+    },
+    {
+     "who": "M",
+     "char": "laplace",
+     "kind": "say",
+     "text": "So do you think you could at least spare my life, huh?"
+    }
+   ],
+   "sfx": [],
+   "fx": []
+  },
+  {
+   "id": "p34s02",
+   "page": 34,
+   "scene": 2,
+   "image": "page34_scene02.png",
+   "w": 920,
+   "h": 489,
+   "lines": [
+    {
+     "who": "M",
+     "char": "yuuki",
+     "kind": "think",
+     "text": "This is so pathetic..."
+    },
+    {
+     "who": "M",
+     "char": "yuuki",
+     "kind": "think",
+     "text": "If I could have beaten Guy, I wouldn't have forced Laplace to resort to that act."
+    }
+   ],
+   "sfx": [],
+   "fx": []
+  },
+  {
+   "id": "p34s03",
+   "page": 34,
+   "scene": 3,
+   "image": "page34_scene03.png",
+   "w": 920,
+   "h": 393,
+   "lines": [
+    {
+     "who": "M",
+     "char": "yuuki",
+     "kind": "think",
+     "text": "If only I had more power..."
+    },
+    {
+     "who": "M",
+     "char": "inner_voice",
+     "kind": "say",
+     "text": "You want power?"
+    }
+   ],
+   "sfx": [],
+   "fx": []
+  },
+  {
+   "id": "p35s01",
+   "page": 35,
+   "scene": 1,
+   "image": "page35_scene01.png",
+   "w": 921,
+   "h": 347,
+   "lines": [
+    {
+     "who": "M",
+     "char": "yuuki",
+     "kind": "think",
+     "text": "Who's that?"
+    },
+    {
+     "who": "M",
+     "char": "inner_voice",
+     "kind": "say",
+     "text": "You want power, don't you?"
+    },
+    {
+     "who": "M",
+     "char": "inner_voice",
+     "kind": "say",
+     "text": "Then take my hand."
+    }
+   ],
+   "sfx": [],
+   "fx": []
+  },
+  {
+   "id": "p35s02",
+   "page": 35,
+   "scene": 2,
+   "image": "page35_scene02.png",
+   "w": 921,
+   "h": 455,
+   "lines": [
+    {
+     "who": "M",
+     "char": "inner_voice",
+     "kind": "say",
+     "text": "Let me take over, and you'll score the most powerful force imaginable."
+    },
+    {
+     "who": "M",
+     "char": "inner_voice",
+     "kind": "say",
+     "text": "Even world conquest would be easy as pie, I think, if you took my hand."
+    },
+    {
+     "who": "M",
+     "char": "inner_voice",
+     "kind": "say",
+     "text": "Now, make your choice..."
+    }
+   ],
+   "sfx": [],
+   "fx": []
+  },
+  {
+   "id": "p35s03",
+   "page": 35,
+   "scene": 3,
+   "image": "page35_scene03.png",
+   "w": 842,
+   "h": 480,
+   "lines": [
+    {
+     "who": "M",
+     "char": "yuuki",
+     "kind": "think",
+     "text": "Shut up. I'm me, all right?"
+    },
+    {
+     "who": "M",
+     "char": "yuuki",
+     "kind": "think",
+     "text": "You're not my friend."
+    },
+    {
+     "who": "M",
+     "char": "yuuki",
+     "kind": "think",
+     "text": "And I'm not cheap enough to achieve my goals with the help..."
+    },
+    {
+     "who": "M",
+     "char": "yuuki",
+     "kind": "think",
+     "text": "...of someone I don't even know!"
+    }
+   ],
+   "sfx": [],
+   "fx": []
+  },
+  {
+   "id": "p36s01",
+   "page": 36,
+   "scene": 1,
+   "image": "page36_scene01.png",
+   "w": 818,
+   "h": 451,
+   "lines": [
+    {
+     "who": "M",
+     "char": "yuuki",
+     "kind": "think",
+     "text": "Such an annoying proposal. It makes me sick."
+    },
+    {
+     "who": "M",
+     "char": "yuuki",
+     "kind": "think",
+     "text": "But at least I have my senses back."
+    }
+   ],
+   "sfx": [],
+   "fx": []
+  },
+  {
+   "id": "p36s02",
+   "page": 36,
+   "scene": 2,
+   "image": "page36_scene02.png",
+   "w": 921,
+   "h": 779,
+   "lines": [
+    {
+     "who": "M",
+     "char": "yuuki",
+     "kind": "say",
+     "text": "Geez, Laplace, don't push your luck."
+    },
+    {
+     "who": "M",
+     "char": "yuuki",
+     "kind": "say",
+     "text": "Do I seem that helpless to you right now?"
+    },
+    {
+     "who": "M",
+     "char": "laplace",
+     "kind": "say",
+     "text": "Boss...!"
+    },
+    {
+     "who": "M",
+     "char": "yuuki",
+     "kind": "think",
+     "text": "There's no way I'd ever beat him by force..."
+    },
+    {
+     "who": "M",
+     "char": "yuuki",
+     "kind": "think",
+     "text": "...but now, it's a mind game."
+    }
+   ],
+   "sfx": [],
+   "fx": []
+  },
+  {
+   "id": "p37s01",
+   "page": 37,
+   "scene": 1,
+   "image": "page37_scene01.png",
+   "w": 864,
+   "h": 398,
+   "lines": [
+    {
+     "who": "M",
+     "char": "yuuki",
+     "kind": "say",
+     "text": "Yeah, I never thought you'd be that powerful."
+    },
+    {
+     "who": "M",
+     "char": "yuuki",
+     "kind": "say",
+     "text": "But you don't want to kill us at all, do you?"
+    },
+    {
+     "who": "M",
+     "char": "guy",
+     "kind": "say",
+     "text": "What makes you think that?"
+    }
+   ],
+   "sfx": [],
+   "fx": []
+  },
+  {
+   "id": "p37s02",
+   "page": 37,
+   "scene": 2,
+   "image": "page37_scene02.png",
+   "w": 818,
+   "h": 338,
+   "lines": [
+    {
+     "who": "M",
+     "char": "yuuki",
+     "kind": "say",
+     "text": "Well, I mean, if you really wanted to, you could've massacred us a long time ago."
+    },
+    {
+     "who": "M",
+     "char": "yuuki",
+     "kind": "say",
+     "text": "But all I can really do with you now is negotiate."
+    }
+   ],
+   "sfx": [],
+   "fx": []
+  },
+  {
+   "id": "p37s03",
+   "page": 37,
+   "scene": 3,
+   "image": "page37_scene03.png",
+   "w": 915,
+   "h": 596,
+   "lines": [
+    {
+     "who": "M",
+     "char": "yuuki",
+     "kind": "say",
+     "text": "So listen, demon lord Guy. I have an offer for you."
+    },
+    {
+     "who": "M",
+     "char": "yuuki",
+     "kind": "say",
+     "text": "If you let us go, I think we can help you out a little, if you get my drift."
+    },
+    {
+     "who": "M",
+     "char": "guy",
+     "kind": "say",
+     "text": "Oh?"
+    }
+   ],
+   "sfx": [],
+   "fx": []
+  },
+  {
+   "id": "p38s01",
+   "page": 38,
+   "scene": 1,
+   "image": "page38_scene01.png",
+   "w": 817,
+   "h": 344,
+   "lines": [
+    {
+     "who": "M",
+     "char": "yuuki",
+     "kind": "say",
+     "text": "I guess you don't want us cooperating with the Eastern Empire..."
+    },
+    {
+     "who": "M",
+     "char": "yuuki",
+     "kind": "say",
+     "text": "...but I'd like you to reconsider that."
+    }
+   ],
+   "sfx": [],
+   "fx": []
+  },
+  {
+   "id": "p38s02",
+   "page": 38,
+   "scene": 2,
+   "image": "page38_scene02.png",
+   "w": 818,
+   "h": 230,
+   "lines": [
+    {
+     "who": "M",
+     "char": "guy",
+     "kind": "say",
+     "text": "...Go on."
+    }
+   ],
+   "sfx": [],
+   "fx": []
+  },
+  {
+   "id": "p38s03",
+   "page": 38,
+   "scene": 3,
+   "image": "page38_scene03.png",
+   "w": 451,
+   "h": 653,
+   "lines": [
+    {
+     "who": "M",
+     "char": "yuuki",
+     "kind": "say",
+     "text": "First off, I'll say that we're trying to conquer the world."
+    },
+    {
+     "who": "M",
+     "char": "yuuki",
+     "kind": "say",
+     "text": "To do that, we're gonna have to fight the Eastern Empire sooner or later."
+    }
+   ],
+   "sfx": [],
+   "fx": []
+  },
+  {
+   "id": "p38s04",
+   "page": 38,
+   "scene": 4,
+   "image": "page38_scene04.png",
+   "w": 406,
+   "h": 677,
+   "lines": [
+    {
+     "who": "M",
+     "char": "yuuki",
+     "kind": "say",
+     "text": "And I just learned how strong you are. I can feel it in my bones."
+    },
+    {
+     "who": "M",
+     "char": "yuuki",
+     "kind": "say",
+     "text": "I got no plans to defy you for now."
+    }
+   ],
+   "sfx": [],
+   "fx": []
+  },
+  {
+   "id": "p39s01",
+   "page": 39,
+   "scene": 1,
+   "image": "page39_scene01.png",
+   "w": 492,
+   "h": 482,
+   "lines": [
+    {
+     "who": "M",
+     "char": "yuuki",
+     "kind": "say",
+     "text": "So it'd be more natural for me to head over to the Empire and take it down first, right?"
+    }
+   ],
+   "sfx": [],
+   "fx": []
+  },
+  {
+   "id": "p39s02",
+   "page": 39,
+   "scene": 2,
+   "image": "page39_scene02.png",
+   "w": 372,
+   "h": 444,
+   "lines": [
+    {
+     "who": "M",
+     "char": "laplace",
+     "kind": "think",
+     "text": "This is crazy."
+    },
+    {
+     "who": "M",
+     "char": "laplace",
+     "kind": "think",
+     "text": "The logic is sheer madness..."
+    }
+   ],
+   "sfx": [],
+   "fx": []
+  },
+  {
+   "id": "p39s03",
+   "page": 39,
+   "scene": 3,
+   "image": "page39_scene03.png",
+   "w": 921,
+   "h": 819,
+   "lines": [
+    {
+     "who": "M",
+     "char": "laplace",
+     "kind": "think",
+     "text": "...But why does Guy look so dang entertained by it?!"
+    },
+    {
+     "who": "M",
+     "char": "guy",
+     "kind": "say",
+     "text": "So you're still trying to challenge me?"
+    },
+    {
+     "who": "M",
+     "char": "yuuki",
+     "kind": "say",
+     "text": "Of course. I'm looking to conquer the world, remember."
+    },
+    {
+     "who": "M",
+     "char": "yuuki",
+     "kind": "say",
+     "text": "And I can't win against you right now, but I'm gonna surpass you someday. You'll see."
+    }
+   ],
+   "sfx": [],
+   "fx": []
+  },
+  {
+   "id": "p40s01",
+   "page": 40,
+   "scene": 1,
+   "image": "page40_scene01.png",
+   "w": 920,
+   "h": 526,
+   "lines": [
+    {
+     "who": "M",
+     "char": "guy",
+     "kind": "say",
+     "text": "Uh-huh."
+    },
+    {
+     "who": "M",
+     "char": "guy",
+     "kind": "say",
+     "text": "And if you four topple the Empire, would that benefit me in some way?"
+    },
+    {
+     "who": "M",
+     "char": "yuuki",
+     "kind": "say",
+     "text": "That's right."
+    }
+   ],
+   "sfx": [],
+   "fx": []
+  },
+  {
+   "id": "p40s02",
+   "page": 40,
+   "scene": 2,
+   "image": "page40_scene02.png",
+   "w": 850,
+   "h": 318,
+   "lines": [
+    {
+     "who": "M",
+     "char": "yuuki",
+     "kind": "say",
+     "text": "I don't know why yet, but I don't think..."
+    },
+    {
+     "who": "M",
+     "char": "yuuki",
+     "kind": "say",
+     "text": "...you want the Eastern Empire to conquer the West, either."
+    },
+    {
+     "who": "M",
+     "char": "yuuki",
+     "kind": "say",
+     "text": "Am I wrong?"
+    }
+   ],
+   "sfx": [],
+   "fx": []
+  },
+  {
+   "id": "p40s03",
+   "page": 40,
+   "scene": 3,
+   "image": "page40_scene03.png",
+   "w": 339,
+   "h": 503,
+   "lines": [],
+   "sfx": [],
+   "fx": []
+  },
+  {
+   "id": "p40s04",
+   "page": 40,
+   "scene": 4,
+   "image": "page40_scene04.png",
+   "w": 581,
+   "h": 503,
+   "lines": [
+    {
+     "who": "M",
+     "char": "yuuki",
+     "kind": "say",
+     "text": "Yes, I want to lend a hand to the Empire for now..."
+    },
+    {
+     "who": "M",
+     "char": "yuuki",
+     "kind": "say",
+     "text": "...but I'm not gonna affiliate myself with it."
+    },
+    {
+     "who": "M",
+     "char": "yuuki",
+     "kind": "say",
+     "text": "I'll eat away at it from the inside, and I'll use it for my own goals."
+    }
+   ],
+   "sfx": [],
+   "fx": []
+  },
+  {
+   "id": "p41s01",
+   "page": 41,
+   "scene": 1,
+   "image": "page41_scene01.png",
+   "w": 921,
+   "h": 571,
+   "lines": [
+    {
+     "who": "M",
+     "char": "guy",
+     "kind": "say",
+     "text": "Hmm. I see. So if the Empire shares a goal with you, you'll help. But beyond that, there's no telling what will happen?"
+    }
+   ],
+   "sfx": [],
+   "fx": []
+  },
+  {
+   "id": "p41s02",
+   "page": 41,
+   "scene": 2,
+   "image": "page41_scene02.png",
+   "w": 818,
+   "h": 394,
+   "lines": [
+    {
+     "who": "M",
+     "char": "guy",
+     "kind": "say",
+     "text": "And you're thinking about borrowing the Empire's forces to take down Leon and Rimuru. Aren't you, you bastard?"
+    }
+   ],
+   "sfx": [],
+   "fx": []
+  },
+  {
+   "id": "p41s03",
+   "page": 41,
+   "scene": 3,
+   "image": "page41_scene03.png",
+   "w": 921,
+   "h": 393,
+   "lines": [
+    {
+     "who": "M",
+     "char": "yuuki",
+     "kind": "say",
+     "text": "You got it."
+    },
+    {
+     "who": "M",
+     "char": "yuuki",
+     "kind": "say",
+     "text": "I'll conquer them all, and when I'm done..."
+    }
+   ],
+   "sfx": [],
+   "fx": []
+  },
+  {
+   "id": "p42s01",
+   "page": 42,
+   "scene": 1,
+   "image": "page42_scene01.png",
+   "w": 859,
+   "h": 619,
+   "lines": [
+    {
+     "who": "M",
+     "char": "yuuki",
+     "kind": "say",
+     "text": "...I'll get you last, demon lord Guy Crimson."
+    },
+    {
+     "who": "M",
+     "char": "guy",
+     "kind": "say",
+     "text": "The \"Moderate Harlequin Alliance,\" you said?"
+    }
+   ],
+   "sfx": [],
+   "fx": []
+  },
+  {
+   "id": "p42s02",
+   "page": 42,
+   "scene": 2,
+   "image": "page42_scene02.png",
+   "w": 921,
+   "h": 643,
+   "lines": [
+    {
+     "who": "M",
+     "char": "guy",
+     "kind": "say",
+     "text": "Your ambitions certainly are a joke, aren't they?"
+    },
+    {
+     "who": "M",
+     "char": "guy",
+     "kind": "say",
+     "text": "A joker card meddling with all the other pieces in our game!"
+    },
+    {
+     "who": "M",
+     "char": "guy",
+     "kind": "say",
+     "text": "I like it. You're making a pretty convincing offer."
+    }
+   ],
+   "sfx": [],
+   "fx": []
+  },
+  {
+   "id": "p43s01",
+   "page": 43,
+   "scene": 1,
+   "image": "page43_scene01.png",
+   "w": 931,
+   "h": 1378,
+   "lines": [
+    {
+     "who": "M",
+     "char": "guy",
+     "kind": "say",
+     "text": "You've got courage, at least, and for that I'll let you go this time."
+    },
+    {
+     "who": "F",
+     "char": "teare",
+     "kind": "say",
+     "text": "Um... they're gone now, right?"
+    },
+    {
+     "who": "M",
+     "char": "laplace",
+     "kind": "say",
+     "text": "Boss?!"
+    },
+    {
+     "who": "M",
+     "char": "laplace",
+     "kind": "say",
+     "text": "Heh heh... You really do blow my mind, boss."
+    }
+   ],
+   "sfx": [],
+   "fx": []
+  },
+  {
+   "id": "p44s01",
+   "page": 44,
+   "scene": 1,
+   "image": "page44_scene01.png",
+   "w": 921,
+   "h": 345,
+   "lines": [],
+   "sfx": [],
+   "fx": []
+  },
+  {
+   "id": "p44s02",
+   "page": 44,
+   "scene": 2,
+   "image": "page44_scene02.png",
+   "w": 818,
+   "h": 320,
+   "lines": [
+    {
+     "who": "F",
+     "char": "kagali",
+     "kind": "say",
+     "text": "He fought with Guy?!"
+    }
+   ],
+   "sfx": [],
+   "fx": []
+  },
+  {
+   "id": "p44s03",
+   "page": 44,
+   "scene": 3,
+   "image": "page44_scene03.png",
+   "w": 817,
+   "h": 263,
+   "lines": [
+    {
+     "who": "F",
+     "char": "kagali",
+     "kind": "say",
+     "text": "I'm amazed you lived to tell the tale..."
+    }
+   ],
+   "sfx": [],
+   "fx": []
+  },
+  {
+   "id": "p44s04",
+   "page": 44,
+   "scene": 4,
+   "image": "page44_scene04.png",
+   "w": 850,
+   "h": 393,
+   "lines": [
+    {
+     "who": "F",
+     "char": "teare",
+     "kind": "say",
+     "text": "Can you believe it, President?"
+    },
+    {
+     "who": "F",
+     "char": "teare",
+     "kind": "say",
+     "text": "All that incredible bravado the boss had for him..."
+    },
+    {
+     "who": "M",
+     "char": "laplace",
+     "kind": "say",
+     "text": "Yeah, and he even stomped all over my brilliant plan to get us out of there!"
+    },
+    {
+     "who": "M",
+     "char": "footman",
+     "kind": "say",
+     "text": "Ho ho hoh! I always trusted the boss, I did."
+    }
+   ],
+   "sfx": [],
+   "fx": []
+  },
+  {
+   "id": "p45s01",
+   "page": 45,
+   "scene": 1,
+   "image": "page45_scene01.png",
+   "w": 345,
+   "h": 423,
+   "lines": [
+    {
+     "who": "M",
+     "char": "yuuki",
+     "kind": "say",
+     "text": "Ahh, how glorious it is to be alive..."
+    },
+    {
+     "who": "M",
+     "char": "laplace",
+     "kind": "say",
+     "text": "Ha ha ha! You bet!"
+    }
+   ],
+   "sfx": [],
+   "fx": []
+  },
+  {
+   "id": "p45s02",
+   "page": 45,
+   "scene": 2,
+   "image": "page45_scene02.png",
+   "w": 504,
+   "h": 458,
+   "lines": [
+    {
+     "who": "M",
+     "char": "yuuki",
+     "kind": "think",
+     "text": "Nothing I tried even remotely worked on the demon lord Guy."
+    },
+    {
+     "who": "M",
+     "char": "yuuki",
+     "kind": "think",
+     "text": "His magic can overcome my \"Anti-Skill\"..."
+    },
+    {
+     "who": "M",
+     "char": "yuuki",
+     "kind": "think",
+     "text": "There's always someone more powerful than you, huh?"
+    }
+   ],
+   "sfx": [],
+   "fx": []
+  },
+  {
+   "id": "p45s03",
+   "page": 45,
+   "scene": 3,
+   "image": "page45_scene03.png",
+   "w": 818,
+   "h": 278,
+   "lines": [
+    {
+     "who": "M",
+     "char": "yuuki",
+     "kind": "think",
+     "text": "Frankly, it's just wrecked my confidence."
+    },
+    {
+     "who": "M",
+     "char": "yuuki",
+     "kind": "think",
+     "text": "But..."
+    }
+   ],
+   "sfx": [],
+   "fx": []
+  },
+  {
+   "id": "p45s04",
+   "page": 45,
+   "scene": 4,
+   "image": "page45_scene04.png",
+   "w": 842,
+   "h": 525,
+   "lines": [
+    {
+     "who": "M",
+     "char": "yuuki",
+     "kind": "say",
+     "text": "Well, things just got a lot more interesting."
+    },
+    {
+     "who": "M",
+     "char": "yuuki",
+     "kind": "say",
+     "text": "And that's how a game works, right? The harder it is, the more exciting it gets."
+    }
+   ],
+   "sfx": [],
+   "fx": []
+  },
+  {
+   "id": "p46s01",
+   "page": 46,
+   "scene": 1,
+   "image": "page46_scene01.png",
+   "w": 921,
+   "h": 457,
+   "lines": [
+    {
+     "who": "M",
+     "char": "yuuki",
+     "kind": "think",
+     "text": "But actually, what was that voice I heard, anyway?"
+    },
+    {
+     "who": "M",
+     "char": "yuuki",
+     "kind": "think",
+     "text": "I felt like it was coming from within me, somehow."
+    }
+   ],
+   "sfx": [],
+   "fx": []
+  },
+  {
+   "id": "p46s02",
+   "page": 46,
+   "scene": 2,
+   "image": "page46_scene02.png",
+   "w": 817,
+   "h": 318,
+   "lines": [
+    {
+     "who": "M",
+     "char": "yuuki",
+     "kind": "think",
+     "text": "If there's another skill hidden within me..."
+    },
+    {
+     "who": "M",
+     "char": "yuuki",
+     "kind": "think",
+     "text": "...it'd be \"Avarice,\" which I got just recently."
+    }
+   ],
+   "sfx": [],
+   "fx": []
+  },
+  {
+   "id": "p46s03",
+   "page": 46,
+   "scene": 3,
+   "image": "page46_scene03.png",
+   "w": 866,
+   "h": 487,
+   "lines": [
+    {
+     "who": "M",
+     "char": "yuuki",
+     "kind": "think",
+     "text": "If there's a skill powerful enough to outclass \"Anti-Skill\"..."
+    },
+    {
+     "who": "M",
+     "char": "yuuki",
+     "kind": "think",
+     "text": "...then perhaps I'd be able to evolve the \"Avarice\" I took from Maribel, too."
+    },
+    {
+     "who": "M",
+     "char": "yuuki",
+     "kind": "think",
+     "text": "I'm the greediest guy alive."
+    },
+    {
+     "who": "M",
+     "char": "yuuki",
+     "kind": "think",
+     "text": "And if I can grant it my greed..."
+    }
+   ],
+   "sfx": [],
+   "fx": []
+  },
+  {
+   "id": "p47s01",
+   "page": 47,
+   "scene": 1,
+   "image": "page47_scene01.png",
+   "w": 168,
+   "h": 297,
+   "lines": [],
+   "sfx": [],
+   "fx": []
+  },
+  {
+   "id": "p47s02",
+   "page": 47,
+   "scene": 2,
+   "image": "page47_scene02.png",
+   "w": 753,
+   "h": 297,
+   "lines": [
+    {
+     "who": "M",
+     "char": "inner_voice",
+     "kind": "say",
+     "text": "Willing to join hands with me now?"
+    },
+    {
+     "who": "M",
+     "char": "yuuki",
+     "kind": "think",
+     "text": "No. Not that."
+    }
+   ],
+   "sfx": [],
+   "fx": []
+  },
+  {
+   "id": "p47s03",
+   "page": 47,
+   "scene": 3,
+   "image": "page47_scene03.png",
+   "w": 818,
+   "h": 290,
+   "lines": [
+    {
+     "who": "M",
+     "char": "inner_voice",
+     "kind": "say",
+     "text": "So why are you here?"
+    },
+    {
+     "who": "M",
+     "char": "yuuki",
+     "kind": "think",
+     "text": "I have an errand for you."
+    }
+   ],
+   "sfx": [],
+   "fx": []
+  },
+  {
+   "id": "p47s04",
+   "page": 47,
+   "scene": 4,
+   "image": "page47_scene04.png",
+   "w": 921,
+   "h": 337,
+   "lines": [
+    {
+     "who": "M",
+     "char": "inner_voice",
+     "kind": "say",
+     "text": "An errand?"
+    },
+    {
+     "who": "M",
+     "char": "yuuki",
+     "kind": "think",
+     "text": "Yep. I thought you could give me your powers."
+    },
+    {
+     "who": "M",
+     "char": "inner_voice",
+     "kind": "say",
+     "text": "Don't be silly."
+    },
+    {
+     "who": "M",
+     "char": "yuuki",
+     "kind": "think",
+     "text": "I'm not. I'm serious."
+    }
+   ],
+   "sfx": [],
+   "fx": []
+  },
+  {
+   "id": "p47s05",
+   "page": 47,
+   "scene": 5,
+   "image": "page47_scene05.png",
+   "w": 921,
+   "h": 387,
+   "lines": [
+    {
+     "who": "M",
+     "char": "inner_voice",
+     "kind": "say",
+     "text": "What kind of stupidity is--?"
+    },
+    {
+     "who": "M",
+     "char": "yuuki",
+     "kind": "think",
+     "text": "Sorry. You're in my way."
+    }
+   ],
+   "sfx": [],
+   "fx": []
+  },
+  {
+   "id": "p48s01",
+   "page": 48,
+   "scene": 1,
+   "image": "page48_scene01.png",
+   "w": 921,
+   "h": 561,
+   "lines": [
+    {
+     "who": "F",
+     "char": "world_voice",
+     "kind": "say",
+     "text": "Confirmed. Conditions satisfied."
+    },
+    {
+     "who": "M",
+     "char": "yuuki",
+     "kind": "think",
+     "text": "I'll be sure to make real good use of your power."
+    }
+   ],
+   "sfx": [],
+   "fx": [
+    "pulse"
+   ]
+  },
+  {
+   "id": "p48s02",
+   "page": 48,
+   "scene": 2,
+   "image": "page48_scene02.png",
+   "w": 921,
+   "h": 795,
+   "lines": [
+    {
+     "who": "F",
+     "char": "world_voice",
+     "kind": "say",
+     "text": "The unique skill \"Avarice\" has evolved into the ultimate skill \"Mammon, Lord of Greed.\""
+    }
+   ],
+   "sfx": [],
+   "fx": []
+  },
+  {
+   "id": "p49s01",
+   "page": 49,
+   "scene": 1,
+   "image": "page49_scene01.png",
+   "w": 1706,
+   "h": 960,
+   "lines": [],
+   "sfx": [],
+   "fx": []
+  }
+ ]
+}
